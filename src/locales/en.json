@@ -1,0 +1,17 @@
+{
+    "Non impostato": "Not set",
+    "Minuti": "Minutes",
+    "Ore": "Hours",
+    "Giorni": "Days",
+    "Settimana": "Week",
+    "Mesi": "Months",
+    "Anni": "Years",
+    "Ogni :count :type :period": "Every :count :type :period",
+    "tra :start_date e :end_date": "between :start_date and :end_date",
+    "Imposta questo valore per eseguire il cronjob tra le date salezionate": "Set this value to run the cronjob between the selected dates",
+    "Esecuzione": "Execution",
+    "Stato": "Status",
+    "Avvia": "Start",
+    "Ferma": "Stop",
+    "Vuoi confermare?": "Do you want to confirm?"
+}
